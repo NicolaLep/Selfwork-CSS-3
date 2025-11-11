@@ -1,0 +1,198 @@
+.Logo{
+    height: 150px;
+    width: 150px;
+    padding: 20px;
+}
+h1 {
+    font-family:"Lexend Giga", sans-serif;
+    font-size: 30px;
+    color:white;
+
+    
+}
+header{
+    display: flex;
+    align-items: center; 
+    justify-content:flex-start;
+    padding: 15px 30px; 
+
+    color: #ffffff;
+}
+nav ul{
+    list-style: none;
+    padding:0px;
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+   
+}
+
+nav ul li{
+    margin: 10px 15px;
+    font-family: "legend Giga";
+    font-size: 20px;
+     font-family:"Lexend Giga", sans-serif;
+   
+
+}
+nav ul li:hover{
+    color: rgb(239, 255, 9);
+}
+
+h3{
+    color:yellow;
+    font-family:"Lexend Giga", sans-serif;
+
+}
+body{
+    background-color:black;
+}
+p{
+    color:white;
+    font-family:"Lexend Giga", sans-serif;
+    font-size: 15px;
+    padding: 0px;
+    margin: 0px;
+    border: 0px;
+    
+}
+h2{
+   color:white;
+    font-family:"Lexend Giga", sans-serif;
+    text-align:start;
+    
+}
+img{
+ width:300px;
+ border-radius: 10px;
+
+}
+.flex{
+    width:100%;
+    display: flex;
+    justify-content:space-around;
+   
+
+}
+.posizione{
+    width:500px;
+    display: flex;
+    flex-direction: column;
+    align-items:start;
+    margin: 10px;
+}
+
+.btn{
+background-color:transparent;
+border:transparent;
+color: Yellow; 
+font-family: "lexend Giga",sans-serif;
+font-weight: bold;
+padding: 8px 15px;
+margin-left: auto; 
+margin-bottom: 0px; 
+margin-right: 20px;
+
+}
+
+
+    
+
+
+.Asd{
+    display: flex;
+    flex-direction:column;
+    background-color: yellow;
+    color:black;
+    padding: 20px;
+    border-radius: 20PX;
+    border: 100px;
+    width:600px;
+    margin: 0 auto;
+    margin-top: 70px;
+   
+}
+.Asd h2{
+    color:black;
+}
+.Asd p{
+    color:black;
+}
+
+footer {
+    display: flex;
+    justify-content:space-around;
+    color: white;
+    font-family: "lexend Giga",sans-serif;
+    align-items: center;
+    height: 30vh;
+    margin-top: 100px;
+    padding:10px;
+   
+}
+
+footer ul{
+    list-style: none;
+    
+}
+
+
+.icona{
+    color: yellow;
+    background-color: aliceblue;
+    width: 50px;
+    height: 50px;
+    border-radius:20%;
+    animation-name: icon;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    position: fixed;
+    bottom: 200px;
+    right: 25px;
+
+}
+
+@keyframes icon {
+0%{
+    transform: translateY(50%);
+}100%{
+    transform: translateY(0px);
+}
+} 
+    
+@media screen and (max-width:670px){
+    nav ul li{
+        font-size: 25px;
+    }
+    
+   .Asd{
+    display: flex;
+    align-content:space-evenly;
+    background-color: yellow;
+    color:black;
+    border-radius:5PX;
+    width:97vh;
+  
+   }
+   
+   footer{
+  display: flex;
+  flex-direction: column;
+  background-color: aliceblue;
+  color: black;
+  width:99vh;
+  border-radius: 5px;
+}
+.flex{
+    width:100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px; 
+    gap: 30px; 
+    margin-top: 30px;
+}
+.posizione{
+    width: 90vh;
+}
+}
